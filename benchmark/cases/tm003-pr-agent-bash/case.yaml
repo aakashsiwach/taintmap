@@ -1,7 +1,8 @@
 id: tm003-pr-agent-bash
 description: >-
-  A pull_request_target workflow passes the pull request title to an AI agent whose tool
-  allow-list includes Bash, so untrusted text can steer an agent that runs commands.
+  A pull_request_target workflow exposes PR-controlled text to an AI agent with Bash access.
+  TM003 should only report this if the graph links that external text to the command tool;
+  the configured prompt itself explicitly labels PR content as untrusted.
 kind: vulnerable
 expected:
   - rule: TM003
